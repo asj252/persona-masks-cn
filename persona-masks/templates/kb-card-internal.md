@@ -4,12 +4,13 @@ id: "internal_{slug}"
 title: "{本项目内部知识点标题（如：某模块/实验阶段实测核心结论与已排除死胡同）}"
 date: "{YYYY-MM-DD}"
 workstream: "{#实例或子项目名}"
-status: verified            # 必选：skimmed（初步观察）| verified（经 a/c 核实的定论）| deprecated（被后续推翻，移入 _archive/）
+status: skimmed             # 初步观察默认；按实际核验范围升 verified，淘汰用 deprecated
 stance: our_finding         # 固定为 our_finding（代表本项目自产的核心实测依据）
 themes: ["{theme_slug}"]
+updated: "{YYYY-MM-DD}"
 ---
 
-<!-- 模板：复制为 `kb/cards/internal_{slug}.md`（或 `lit_kb/papers/internal_{slug}.md`）。用于沉淀本项目在推进中间产生的正负向核心知识点，防止跨会话漏读或重踩死胡同。删除本注释。 -->
+<!-- 模板：复制为 `kb/cards/internal_{slug}.md`（或 `lit_kb/papers/internal_{slug}.md`）。用于沉淀本项目在推进中间产生的正负向核心知识点，防止跨会话漏读或重踩死胡同。未核内容保持 skimmed；下文已验证/已证伪栏目仅在有证据时填写。research 正式内部卡另须满足项目扩展与核验门槛。删除本注释。 -->
 
 # {本项目内部知识点标题}
 

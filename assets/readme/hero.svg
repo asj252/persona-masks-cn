@@ -1,56 +1,200 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-labelledby="t d" xml:lang="zh-Hans">
   <title id="t">人格面具 persona-masks：不写形容词，写数得出的规则</title>
-  <desc id="d">动脑想：不写请发挥创意，改成先读已有选项、不许重复、每个方向写三次变招。动手做：不写请仔细检查，改成另一个面具审、重跑检查脚本、a 按输出判定。</desc>
+  <desc id="d">六大主角色面具 p 幕僚长、a 建筑师、s 思索者、d 数据家、e 工程师、c 批判者。动脑想：先读已有选项、不许重复、分阶段发散。独立查：另一个面具审、重跑检查脚本、a 按输出判定。</desc>
+
+  <!-- 外层硬阴影与冷钢灰底板（对齐 writing-forge 工坊质感） -->
   <g id="card">
-    <rect x="12" y="14" width="1180" height="362" rx="28" fill="#1A1423" opacity="0.14"/>
-    <rect x="4" y="4" width="1180" height="362" rx="28" fill="#FFFFFF" stroke="#1A1423" stroke-width="3"/>
+    <rect x="12" y="14" width="1180" height="362" rx="28" fill="#1A1423" opacity="0.16"/>
+    <rect x="4" y="4" width="1180" height="362" rx="28" fill="#AAB3BA"/>
   </g>
-  <text x="60" y="72" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace" font-size="15" fill="#57068C" font-weight="700" letter-spacing="2.5">AGENT SKILL · MARKDOWN</text>
-  <text x="58" y="128" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="52" fill="#1A1423" font-weight="760" letter-spacing="-1.5">人格面具</text>
-  <text x="276" y="128" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace" font-size="24" fill="#6E6680">persona-masks</text>
-  <text x="60" y="180" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="26" fill="#1A1423" font-weight="700">不写「请发挥创意」「请仔细检查」，写数得出的规则。</text>
-  <g transform="translate(92 243) scale(0.4)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FBF6EA" stroke-width="4.5"/><path d="M0 -44 L5 -30 L19 -25 L5 -20 L0 -6 L-5 -20 L-19 -25 L-5 -30Z" fill="#F5A623" stroke-width="2.6"/>
-      <circle cx="-19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
-      <circle cx="19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/></g>
-  <text x="130" y="252" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="26" fill="#1A1423" font-weight="760">动脑想</text>
-  <text x="232" y="252" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="24" fill="#6E6680">「请发挥创意」</text><path d="M228 243.6 L400 243.6" stroke="#57068C" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round"/>
-  <path d="M416 244 L456 244 M447 237 L456 244 L447 251" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="474" y="224" width="159" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/><text x="553.5" y="253" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#1A1423" text-anchor="middle">先读已有选项</text>
-  <rect x="645" y="224" width="116" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/><text x="703.0" y="253" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#1A1423" text-anchor="middle">不许重复</text>
-  <rect x="773" y="224" width="224" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/><text x="885.0" y="253" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#1A1423" text-anchor="middle">每个方向写三次变招</text>
-  <g transform="translate(92 317) scale(0.4)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/><path d="M-36 -24 L-8 -19 L-8 -11 Z" fill="#8B2BE2" stroke-width="2.6"/>
-      <path d="M4 -17 L30 -34 L36 -27 L9 -10Z" fill="#8B2BE2" stroke-width="2.6"/>
-      <path d="M-32 0 L-10 0" stroke-width="3"/>
-      <path d="M-27 0 a6 6 0 0 0 12 0Z" fill="#8B2BE2" stroke-width="2"/>
-      <circle cx="18" cy="4" r="14" fill="#B98AF0" stroke-width="3.5"/>
-      <path d="M11 -2 L20 -9 M10 6 L24 -6" stroke="#FFFFFF" stroke-width="2.2"/></g>
-  <text x="130" y="326" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="26" fill="#1A1423" font-weight="760">动手做</text>
-  <text x="232" y="326" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="24" fill="#6E6680">「请仔细检查」</text><path d="M228 317.6 L400 317.6" stroke="#57068C" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round"/>
-  <path d="M416 318 L456 318 M447 311 L456 318 L447 325" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="474" y="298" width="159" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/><text x="553.5" y="327" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#1A1423" text-anchor="middle">另一个面具审</text>
-  <rect x="645" y="298" width="159" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/><text x="724.5" y="327" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#1A1423" text-anchor="middle">重跑检查脚本</text>
-  <rect x="816" y="298" width="180" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/><text x="906.0" y="327" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#1A1423" text-anchor="middle">a 按输出判定</text>
-  <g transform="translate(842 106) scale(0.46)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FBF6EA" stroke-width="4.5"/><path d="M0 -44 L5 -30 L19 -25 L5 -20 L0 -6 L-5 -20 L-19 -25 L-5 -30Z" fill="#F5A623" stroke-width="2.6"/>
-      <circle cx="-19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
-      <circle cx="19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/></g>
-  <g transform="translate(912 106) scale(0.46)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/><rect x="-32" y="-14" width="20" height="20" rx="3" fill="#8EDC1E" stroke-width="3"/>
-      <rect x="12" y="-14" width="20" height="20" rx="3" fill="#8EDC1E" stroke-width="3"/>
-      <g fill="#8EDC1E" stroke="none"><circle cx="-7" cy="20" r="2.6"/><circle cx="0" cy="20" r="2.6"/><circle cx="7" cy="20" r="2.6"/><circle cx="-7" cy="27" r="2.6"/><circle cx="0" cy="27" r="2.6"/><circle cx="7" cy="27" r="2.6"/><circle cx="-7" cy="34" r="2.6"/><circle cx="0" cy="34" r="2.6"/><circle cx="7" cy="34" r="2.6"/></g></g>
-  <g transform="translate(982 106) scale(0.46)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/><path d="M0 -42 L13 -24 L0 -6 L-13 -24Z M-13 -24 L13 -24 M0 -42 L0 -6" fill="#1CC6E8" stroke-width="2.6"/>
+
+  <defs>
+    <pattern id="bg-tile" width="400" height="200" patternUnits="userSpaceOnUse">
+      <g stroke="#1A1423" stroke-width="1.5" stroke-linejoin="round">
+        <rect x="10" y="10" width="116" height="68" rx="3" fill="#FBF6EA"/>
+        <path d="M24 14 V74 M38 14 V74 M52 14 V74 M66 14 V74 M80 14 V74 M94 14 V74 M108 14 V74 M14 24 H122 M14 38 H122 M14 52 H122 M14 66 H122" fill="none" stroke-width="0.8"/>
+        <rect x="140" y="10" width="60" height="30" rx="3" fill="#FBF6EA"/>
+        <path d="M190 66 L189.6 69.9 L184.4 72 L183 74.7 L184.1 80.1 L181.1 82.6 L176 80.4 L173 81.3 L170 86 L166.1 85.6 L164 80.4 L161.3 79 L155.9 80.1 L153.4 77.1 L155.6 72 L154.7 69 L150 66 L150.4 62.1 L155.6 60 L157 57.3 L155.9 51.9 L158.9 49.4 L164 51.6 L167 50.7 L170 46 L173.9 46.4 L176 51.6 L178.7 53 L184.1 51.9 L186.6 54.9 L184.4 60 L185.3 63 Z" fill="#FBF6EA"/>
+        <circle cx="170" cy="66" r="8" fill="#AAB3BA"/>
+        <rect x="212" y="10" width="84" height="80" rx="3" fill="#FBF6EA"/>
+        <path d="M212 22 L224 10 M212 36 L238 10 M212 50 L252 10 M212 64 L266 10 M212 78 L280 10 M216 90 L296 10 M230 90 L296 24 M244 90 L296 38 M258 90 L296 52 M272 90 L296 66" fill="none" stroke-width="1.1"/>
+        <circle cx="330" cy="34" r="13" fill="none"/>
+        <path d="M312 34 H348 M330 16 V52" fill="none"/>
+        <rect x="360" y="14" width="22" height="22" fill="#8E979F"/>
+        <path d="M365 25 H377 M368 20 L374 30 M374 20 L368 30" stroke-width="1.8"/>
+        <rect x="312" y="64" width="80" height="54" rx="3" fill="#FBF6EA"/>
+        <rect x="10" y="94" width="54" height="96" rx="3" fill="#FBF6EA"/>
+        <circle cx="100" cy="158" r="15" fill="none"/>
+        <path d="M80 158 H120 M100 138 V178" fill="none"/>
+        <rect x="136" y="104" width="110" height="40" rx="3" fill="#FBF6EA"/>
+        <rect x="136" y="154" width="52" height="40" rx="3" fill="#FBF6EA"/>
+        <rect x="260" y="106" width="40" height="84" rx="3" fill="#FBF6EA"/>
+        <rect x="312" y="132" width="80" height="58" rx="3" fill="#FBF6EA"/>
+        <circle cx="352" cy="161" r="11" fill="none"/>
+        <path d="M336 161 H368 M352 145 V177" fill="none"/>
+        <g fill="#1A1423" stroke="none">
+          <circle cx="16" cy="16" r="1.8"/><circle cx="120" cy="16" r="1.8"/><circle cx="16" cy="72" r="1.8"/><circle cx="120" cy="72" r="1.8"/>
+          <circle cx="218" cy="16" r="1.8"/><circle cx="290" cy="16" r="1.8"/><circle cx="218" cy="84" r="1.8"/><circle cx="290" cy="84" r="1.8"/>
+          <circle cx="318" cy="70" r="1.8"/><circle cx="386" cy="70" r="1.8"/><circle cx="318" cy="112" r="1.8"/><circle cx="386" cy="112" r="1.8"/>
+          <circle cx="318" cy="138" r="1.8"/><circle cx="386" cy="138" r="1.8"/><circle cx="318" cy="184" r="1.8"/><circle cx="386" cy="184" r="1.8"/>
+        </g>
+      </g>
+    </pattern>
+
+    <clipPath id="clip-card-outer">
+      <rect x="4" y="4" width="1180" height="362" rx="28"/>
+    </clipPath>
+    <clipPath id="clip-p-hero">
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z"/>
+    </clipPath>
+  </defs>
+
+  <rect id="pattern" x="4" y="4" width="1180" height="362" rx="28" fill="url(#bg-tile)" opacity="0.5" clip-path="url(#clip-card-outer)"/>
+  <rect x="4" y="4" width="1180" height="362" rx="28" fill="none" stroke="#1A1423" stroke-width="3"/>
+
+  <g id="main-panel">
+    <rect x="38" y="38" width="1126" height="310" rx="22" fill="#1A1423" opacity="0.2"/>
+    <rect x="30" y="30" width="1126" height="310" rx="22" fill="#FBF6EA" stroke="#1A1423" stroke-width="3"/>
+    <g fill="#1A1423" opacity="0.18">
+      <circle cx="1136" cy="48" r="1.6"/><circle cx="1144" cy="48" r="1.6"/><circle cx="1144" cy="56" r="1.6"/>
+      <circle cx="48" cy="322" r="1.6"/><circle cx="56" cy="322" r="1.6"/><circle cx="48" cy="314" r="1.6"/>
+    </g>
+  </g>
+
+  <text x="64" y="70" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace" font-size="14" fill="#57068C" font-weight="700" letter-spacing="2.2">AGENT SKILL · MARKDOWN</text>
+  <text x="62" y="124" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="52" fill="#1A1423" font-weight="760" letter-spacing="-1.5">人格面具</text>
+  <text x="278" y="124" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace" font-size="24" fill="#6E6680">persona-masks</text>
+  <text x="64" y="170" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="25" fill="#1A1423" font-weight="700">不写「请发挥创意」「请仔细检查」，写数得出的规则。</text>
+
+  <!-- 右上 6 具面具队列（全数纯白 #FFFFFF 面盘）：p / a / s / d / e / c -->
+  <g id="masks-row">
+    <!-- 1. p 幕僚长（定案版：纯白脸底 + 深紫 #3D0466 细线 + 3 层底带） -->
+    <g transform="translate(804 102) scale(0.45)" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke="none"/>
+      <g clip-path="url(#clip-p-hero)" stroke="#3D0466">
+        <rect x="-50" y="31.0" width="100" height="3.8" fill="#1CC6E8" stroke-width="1.2"/>
+        <path d="M-50 37.5 H50" fill="none" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <rect x="-50" y="40.0" width="100" height="3.8" fill="#9A60E8" stroke-width="1.2"/>
+        <g fill="none" stroke="#F5A623" stroke-width="2.1" stroke-linecap="round">
+          <line x1="-10" y1="-22" x2="-16" y2="-26"/><line x1="-1" y1="-29" x2="-3" y2="-36"/>
+          <line x1="9" y1="-29" x2="10" y2="-36"/><line x1="19" y1="-25" x2="25" y2="-30"/>
+          <line x1="25" y1="-15" x2="33" y2="-16"/><line x1="25" y1="-5" x2="32" y2="-3"/>
+          <line x1="19" y1="4" x2="24" y2="9"/><line x1="9" y1="7" x2="9" y2="15"/>
+        </g>
+        <circle cx="8" cy="-11" r="9.6" fill="#8B46D9" stroke-width="1.5"/>
+        <circle cx="8" cy="-11" r="5.2" fill="#FFFFFF" stroke-width="1.5"/>
+        <path d="M 8 -25 A 14 14 0 1 1 0.0 0.5 L 2.5 -3.2 A 9.6 9.6 0 1 0 8 -20.6 Z" fill="#F5A623" stroke-width="1.5"/>
+        <path d="M 8 -25 A 14 14 0 0 0 -5.6 -14.6 Q -10.5 0.5 -19.2 21.8 Q -15.6 18.8 -9.5 6.8 Q -4.0 -3.2 -1.2 -9.0 A 9.6 9.6 0 0 1 8 -20.6 Z" fill="#1CC6E8" stroke-width="1.5"/>
+      </g>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="none" stroke="#1A1423" stroke-width="4.5"/>
+    </g>
+
+    <!-- 2. a 建筑师 -->
+    <g transform="translate(866 102) scale(0.45)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+      <path d="M0 -42 L13 -24 L0 -6 L-13 -24Z M-13 -24 L13 -24 M0 -42 L0 -6" fill="#1CC6E8" stroke-width="2.6"/>
       <rect x="-30" y="2" width="14" height="28" rx="3" fill="#1CC6E8" stroke-width="2.6"/>
-      <rect x="16" y="2" width="14" height="28" rx="3" fill="#1CC6E8" stroke-width="2.6"/></g>
-  <g transform="translate(1052 106) scale(0.46)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/><circle cx="-17" cy="-10" r="14" fill="none" stroke-width="6" stroke-dasharray="4 3.33"/>
+      <rect x="16" y="2" width="14" height="28" rx="3" fill="#1CC6E8" stroke-width="2.6"/>
+    </g>
+
+    <!-- 3. s 思索者（纯白基底） -->
+    <g transform="translate(928 102) scale(0.45)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+      <path d="M0 -44 L5 -30 L19 -25 L5 -20 L0 -6 L-5 -20 L-19 -25 L-5 -30Z" fill="#F5A623" stroke-width="2.6"/>
+      <circle cx="-19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
+      <circle cx="19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
+    </g>
+
+    <!-- 4. d 数据家 -->
+    <g transform="translate(990 102) scale(0.45)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+      <rect x="-32" y="-14" width="20" height="20" rx="3" fill="#8EDC1E" stroke-width="3"/>
+      <rect x="12" y="-14" width="20" height="20" rx="3" fill="#8EDC1E" stroke-width="3"/>
+      <g fill="#8EDC1E" stroke="none">
+        <circle cx="-7" cy="20" r="2.6"/><circle cx="0" cy="20" r="2.6"/><circle cx="7" cy="20" r="2.6"/>
+        <circle cx="-7" cy="27" r="2.6"/><circle cx="0" cy="27" r="2.6"/><circle cx="7" cy="27" r="2.6"/>
+        <circle cx="-7" cy="34" r="2.6"/><circle cx="0" cy="34" r="2.6"/><circle cx="7" cy="34" r="2.6"/>
+      </g>
+    </g>
+
+    <!-- 5. e 工程师 -->
+    <g transform="translate(1052 102) scale(0.45)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+      <circle cx="-17" cy="-10" r="14" fill="none" stroke-width="6" stroke-dasharray="4 3.33"/>
       <circle cx="17" cy="-10" r="14" fill="none" stroke-width="6" stroke-dasharray="4 3.33"/>
       <circle cx="-17" cy="-10" r="12" fill="#F7931E" stroke-width="2.6"/>
       <circle cx="17" cy="-10" r="12" fill="#F7931E" stroke-width="2.6"/>
       <circle cx="-17" cy="-10" r="3.5" fill="#FBF6EA" stroke-width="2"/>
       <circle cx="17" cy="-10" r="3.5" fill="#FBF6EA" stroke-width="2"/>
       <path d="M-25 14 L-8 14 L-5 10 L5 10 L8 14 L25 14 L20 34 Q0 41 -20 34Z" fill="#3A3540" stroke-width="3"/>
-      <path d="M-12 16 V36 M-4 14 V38 M4 14 V38 M12 16 V36 M-20 22 H20 M-18 29 H18" stroke="#8A8494" stroke-width="1.4"/></g>
-  <g transform="translate(1122 106) scale(0.46)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round"><path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/><path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/><path d="M-36 -24 L-8 -19 L-8 -11 Z" fill="#8B2BE2" stroke-width="2.6"/>
+      <path d="M-12 16 V36 M-4 14 V38 M4 14 V38 M12 16 V36 M-20 22 H20 M-18 29 H18" stroke="#8A8494" stroke-width="1.4"/>
+    </g>
+
+    <!-- 6. c 批判者 -->
+    <g transform="translate(1114 102) scale(0.45)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+      <path d="M-36 -24 L-8 -19 L-8 -11 Z" fill="#8B2BE2" stroke-width="2.6"/>
       <path d="M4 -17 L30 -34 L36 -27 L9 -10Z" fill="#8B2BE2" stroke-width="2.6"/>
       <path d="M-32 0 L-10 0" stroke-width="3"/>
       <path d="M-27 0 a6 6 0 0 0 12 0Z" fill="#8B2BE2" stroke-width="2"/>
       <circle cx="18" cy="4" r="14" fill="#B98AF0" stroke-width="3.5"/>
-      <path d="M11 -2 L20 -9 M10 6 L24 -6" stroke="#FFFFFF" stroke-width="2.2"/></g>
+      <path d="M11 -2 L20 -9 M10 6 L24 -6" stroke="#FFFFFF" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- 第 1 行：s 动脑想（纯白脸底） -->
+  <g transform="translate(86 226) scale(0.38)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+    <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+    <path d="M0 -44 L5 -30 L19 -25 L5 -20 L0 -6 L-5 -20 L-19 -25 L-5 -30Z" fill="#F5A623" stroke-width="2.6"/>
+    <circle cx="-19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
+    <circle cx="19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
+  </g>
+  <text x="122" y="235" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="25" fill="#1A1423" font-weight="760">动脑想</text>
+  <text x="212" y="235" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#6E6680">「请发挥创意」</text>
+  <path d="M210 227 L366 227" stroke="#57068C" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round"/>
+  <path d="M378 227 L410 227 M401 220 L410 227 L401 234" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="422" y="207" width="158" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
+  <text x="501" y="234" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">先读已有选项</text>
+  <rect x="590" y="207" width="114" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
+  <text x="647" y="234" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">不许重复</text>
+  <rect x="714" y="207" width="136" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
+  <text x="782" y="234" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">分阶段发散</text>
+
+  <!-- 第 2 行：c 独立查 -->
+  <g transform="translate(86 290) scale(0.38)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+    <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+    <path d="M-36 -24 L-8 -19 L-8 -11 Z" fill="#8B2BE2" stroke-width="2.6"/>
+    <path d="M4 -17 L30 -34 L36 -27 L9 -10Z" fill="#8B2BE2" stroke-width="2.6"/>
+    <path d="M-32 0 L-10 0" stroke-width="3"/>
+    <path d="M-27 0 a6 6 0 0 0 12 0Z" fill="#8B2BE2" stroke-width="2"/>
+    <circle cx="18" cy="4" r="14" fill="#B98AF0" stroke-width="3.5"/>
+    <path d="M11 -2 L20 -9 M10 6 L24 -6" stroke="#FFFFFF" stroke-width="2.2"/>
+  </g>
+  <text x="122" y="299" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="25" fill="#1A1423" font-weight="760">独立查</text>
+  <text x="212" y="299" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#6E6680">「请仔细检查」</text>
+  <path d="M210 291 L366 291" stroke="#57068C" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round"/>
+  <path d="M378 291 L410 291 M401 284 L410 291 L401 298" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="422" y="271" width="150" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
+  <text x="497" y="298" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">另一个面具审</text>
+  <rect x="582" y="271" width="150" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
+  <text x="657" y="298" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">重跑检查脚本</text>
+  <rect x="742" y="271" width="166" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
+  <text x="825" y="298" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="19" font-weight="600" fill="#1A1423" text-anchor="middle">依实测结果拍板</text>
+
+  <!-- 右下角元数据徽章（统一 Violet 品牌高对比配色） -->
+  <g id="hero-badges">
+    <rect x="918" y="207" width="220" height="40" rx="12" fill="#57068C" stroke="#3D0466" stroke-width="1.5"/>
+    <text x="1028" y="233" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">表列单角色减负 &gt;91%</text>
+
+    <rect x="918" y="271" width="220" height="40" rx="12" fill="#F3EEF8" stroke="#57068C" stroke-width="1.8"/>
+    <text x="1028" y="297" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" font-weight="700" fill="#3D0466" text-anchor="middle">六大角色 · 按复杂度选流程</text>
+  </g>
 </svg>

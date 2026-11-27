@@ -9,7 +9,7 @@ updated: "YYYY-MM-DD"
 
 <!-- 模板：复制为项目的 `kb/PROTOCOL.md`（或 `lit_kb/PROTOCOL.md`，由 a 与 d 共同维护）。按本项目类型调整后删除本注释。 -->
 
-本知识库围绕**本项目自身的核心目标、工作线、假设与瓶颈**建立，采用**「渐进式索引（Index-First）」**与**「外部基准 + 内部自产知识点双源沉淀（Dual-Source Intake）」**，防止上下文膨胀与跨会话重踩死胡同。规则详见 persona-masks 包 `references/kb.md`。
+本知识库围绕**本项目自身的核心目标、工作线、假设与瓶颈**建立，采用**「渐进式索引（Index-First）」**与**「外部基准 + 内部自产知识点双源沉淀（Dual-Source Intake）」**，防止上下文膨胀与跨会话重踩死胡同。读写规则详见 persona-masks 包 `references/kb.md`。YAML 唯一原稿为包内 `references/kb-yaml.md`；建库时将该文件复制为库根 `YAML_SPEC.md`（规范快照，记录来源与采用日期），或在本协议填入实际可用的规范位置。默认使用本库 [YAML 规范快照](YAML_SPEC.md)，复制本模板时须同时准备它；包内相对路径不能直接当项目链接。项目扩展在本协议声明，更新快照须经项目既有授权，不覆盖旧文件。
 
 ## 1. 三层分工与目录结构
 
@@ -32,5 +32,5 @@ updated: "YYYY-MM-DD"
 
 ## 2. 检索与写入守则
 
-1. **README 优先（Read-First）**：启用 kb（含 `a`、`d`、`s` 默认联动）时，先读库根 `README.md`（其次已有 `readme.md`），按当前问题选择相关 `themes/<主题>.md`，默认不全读主题正文；缺索引只列主题文件名／标题再选择，不因只读查询建档；未命中路由时局部检索选择，跨主题比较才读多个相关主题；仅当需核对具体数值、参数、提示模板或原文引句时，才按需展开 Tier 3 卡片。跨主题过滤可用 `rg "stance: our_finding"`、`rg "status: verified"`。
+1. **README 优先（Read-First）**：启用 kb（含 `a`、`d`、`s` 默认联动）时，先读库根 `README.md`（其次已有 `readme.md`），按当前问题选择相关 `themes/<主题>.md`，默认不全读主题正文；缺索引只列主题文件名／标题再选择，不因只读查询建档；未命中路由时局部检索选择，跨主题比较才读多个相关主题；仅当需核对具体数值、参数、提示模板或原文引句时，才按需展开 Tier 3 卡片。跨主题过滤可用 `rg "stance: our_finding"`、`rg "status: verified"`，但 `rg` 仅定位；字段条件需安全解析 frontmatter。
 2. **收尾双源沉淀（Write-Back）**：每完成一轮外部文献调研、实验分析或阶段性自主运行，`a` 或 `d` 必须将新获悉的外部核心依据与**本项目新产生的内部知识点（含正负向结论）**增量写入 `themes/*.md` 与 `cards/*.md`（或 `papers/*.md`），并保持 Tier 2 矩阵与 Tier 3 卡片双向同步。新增／改名／删除主题路由时同步 README；只改卡片不强制重写索引。README 只放路由，不复制正文、卡片或历史账本。

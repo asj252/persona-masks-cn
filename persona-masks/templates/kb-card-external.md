@@ -2,14 +2,15 @@
 type: external_ref
 id: "{citekey_or_id}"
 title: "{完整外部文献、基准方案或技术文档标题}"
-year: {YYYY}
+year: "{YYYY}"
 venue_or_source: "{会议/期刊/仓库/官方文档}"
-status: verified            # 必选：skimmed（初读）| verified（已核实细节）| deprecated（淘汰封存）
+status: skimmed             # 初读默认；核实后改 verified，淘汰封存用 deprecated
 stance: baseline            # 必选：baseline（直接对照基线）| supports（支撑我方）| contradicts（竞争/反驳）| methodology（借镜方法/指标）
 themes: ["{theme_slug}"]
+updated: "{YYYY-MM-DD}"
 ---
 
-<!-- 模板：复制为 `kb/cards/{citekey_or_id}.md`（或 `lit_kb/papers/{citekey}.md`）。仅收录 Top 10%–20% 的关键外部基准，严禁写空泛背景摘要。删除本注释。 -->
+<!-- 模板：复制为 `kb/cards/{citekey_or_id}.md`（或 `lit_kb/papers/{citekey}.md`）。仅收录 Top 10%–20% 的关键外部基准，严禁写空泛背景摘要。按统一 YAML 规范补真实日期；占位内容不代表已核实。删除本注释。 -->
 
 # {完整外部文献、基准方案或技术文档标题}
 

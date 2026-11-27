@@ -3,6 +3,7 @@ type: kb_theme_synthesis
 theme_id: "{theme_slug}"
 title: "{本项目核心工作线或攻坚议题名称}"
 status: active
+themes: ["{theme_slug}"]
 updated: "{YYYY-MM-DD}"
 core_items: ["{citekey_or_id}", "internal_{slug}"]
 ---

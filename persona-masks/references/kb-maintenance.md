@@ -4,12 +4,14 @@
 
 ## structure：三层结构与字段
 
+新建或定向修订的 YAML 字段以 [通用规范](kb-yaml.md) 为准：通用必填、类型必填、选填、项目扩展及 legacy 规则均在该处维护；正文修订不强制迁移无关历史字段。建库复制协议时，同时复制规范为库根 `YAML_SPEC.md` 或配置实际可用位置。
+
 库根 `README.md`（已有 `readme.md` 同样接受）只登记问题／工作线到相关 Tier 2 主题的路由，不复制正文、卡片或历史账本。建库经既有授权后从 `templates/kb-README.md` 复制；不得把补索引当成额外目录创建许可。
 
 3. **三层渐进式防膨胀架构（Tier 1–3）**
    - **Tier 1（外部全局名册／原始账本）**：如外部电子表格、GitHub Issues、实验原始 JSON 账本。保留在原处，严禁在 Markdown 目录中为所有扫描过的条目重复建低密度摘要档。
    - **Tier 2（`kb/themes/*.md` 或 `lit_kb/themes/*.md` — 主题综述与路由表）**：每个活跃议题一档，必含四节：① `全局现状与本项目的核心切入点 / 决策主张`；② `流派演进与本项目内部探索脉络`；③ `横向对比与内部实测路由矩阵`（列：`Citekey/ID | 来源(外部/内部) | Stance | 核心设计/结论 | 验证规模/指标 | 对本项目的具体意义或边界`；一般外部文献只在此表记一行，不建 Tier 3 独立档）；④ `待验证问题与写作/决策素材库`。
-   - **Tier 3（`kb/cards/*.md` 或 `lit_kb/papers/*.md` — 高密度证据卡与内部知识点卡）**：仅收录 Top 10%–20% 的关键外部基准与本项目重要的内部阶段定论（`internal_{slug}.md`）。每个档案必含结构化 YAML 标头（`type`、`id` 或 `citekey`、`title`、`status: skimmed | verified | deprecated`、`stance`、`themes`）、返回所属 Tier 2 主题路由表的 Markdown 相对链接（如 `[{theme_slug}](../themes/{theme_slug}.md)`；移入 `_archive/` 后改为 `../../themes/{theme_slug}.md`）与高密度四要素正文：① `💡 可复用设计 / 已验证核心现象与精确数值`；② `🔪 致命缺陷 / 已证伪死胡同（防重踩指南）`；③ `⚙️ 关键实作参数、校准公式与魔鬼细节`；④ `🔗 仓内原始证据路径（报告/Commit/哈希）或原文金句`。
+   - **Tier 3（`kb/cards/*.md` 或 `lit_kb/papers/*.md` — 高密度证据卡与内部知识点卡）**：仅收录 Top 10%–20% 的关键外部基准与本项目重要的内部阶段定论（`internal_{slug}.md`）。每个档案必含结构化 YAML 标头（`type`、`id` 或 `citekey`、`title`、`status: skimmed | verified | deprecated`、`stance`、`themes`、`updated`；核验字段与 triggers 按通用规范选填）、返回所属 Tier 2 主题路由表的 Markdown 相对链接（如 `[{theme_slug}](../themes/{theme_slug}.md)`；移入 `_archive/` 后改为 `../../themes/{theme_slug}.md`）与高密度四要素正文：① `💡 可复用设计 / 已验证核心现象与精确数值`；② `🔪 致命缺陷 / 已证伪死胡同（防重踩指南）`；③ `⚙️ 关键实作参数、校准公式与魔鬼细节`；④ `🔗 仓内原始证据路径（报告/Commit/哈希）或原文金句`。
 
 ## create：建立与扩充的项目映射
 

@@ -5,6 +5,7 @@
 （角色前言、当前主角色常驻段与「分工的原则」、已启用模块及阶段／动作、当次循环）与项目记忆路径，
 供宿主或命令行装配提示词。规则以各参考文件原文为准，本脚本只按标题切段。
 只用 Python 3.8 以上的标准库；只读文件，不写文件、不联网、不执行别的命令。
+口径说明：输出仅含命中规则段落原文（字符数不等于 token）；在已含 `kb/` 或 `lit_kb/` 的项目目录里，a、d、s 默认已自动联动 kb，故未传 --cwd 到无库目录时 `a` 与 `a$kb` 读集相同。
 
 用法（在任意目录执行，路径按本文件所在的 skill 目录解析）：
   python3 scripts/load_mask_context.py 'a$wid#Demo/Q1'
@@ -322,9 +323,17 @@ def assemble(prefix="", loop=None, cwd=None, data=None, skill=None, detect=True,
     if any(name in actions for name in ("create", "write", "archive")) and "kb" not in modules:
         modules.append("kb")
     project = detect_project(cwd or os.getcwd()) if detect else {"root": None, "start": None, "personas": False, "kb_dir": None, "kb_index": None}
-    if role in ("a", "d", "s") and project["kb_dir"] and "kb" not in modules:
-        modules.append("kb")
-        notes.append(f"项目根目录有 {project['kb_dir']}/：a、d、s 默认按 kb 联动")
+    explicit_kb = "kb" in parsed["modules"]
+    kb_by_action = any(name in actions for name in ("create", "write", "archive"))
+    kb_action_hint = "" if actions else "；写卡／建库可另加 --kb-action"
+    if role in ("a", "d", "s") and project["kb_dir"]:
+        if not explicit_kb and not kb_by_action:
+            modules.append("kb")
+            notes.append(f"项目根目录有 {project['kb_dir']}/：a、d、s 默认按 kb 联动（自动附加 kb 入口；与等价加上 $kb 时读集相同{kb_action_hint}）")
+        elif explicit_kb:
+            notes.append(f"项目根目录有 {project['kb_dir']}/：a、d、s 默认已联动 kb 入口，本次显式 $kb 未再额外增加 kb 正文（不含 kb/ 或 lit_kb/ 的目录才需显式 $kb{kb_action_hint}）")
+        elif kb_by_action:
+            notes.append(f"项目根目录有 {project['kb_dir']}/：a、d、s 默认已联动 kb 入口，本次由 --kb-action 触发追加对应维护细则")
     for alias, name in parsed["aliases"].items():
         notes.append(f"别名 {alias} -> {name}")
     if parsed["snapshot"] and "snapshot" not in actions:
