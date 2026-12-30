@@ -1,6 +1,6 @@
 # KB YAML 通用规范
 
-触发：T036 / issue #81，作者要求统一通用字段、项目扩展与工具主题档。本文随 persona-masks 包维护；使用者可复制到项目或引用安装包内本文件，不依赖任何个人仓库。建库与写入权限仍见 [维护规则](kb-maintenance.md)。
+本页统一通用字段、项目扩展与工具主题档，随 persona-masks 包维护；使用者可复制到项目或引用安装包内本文件，不依赖任何个人仓库。建库与写入权限仍见 [维护规则](kb-maintenance.md)。
 
 ## 适用范围与读取
 
@@ -37,9 +37,9 @@
 
 ### 别名与旧格式
 
-- 旧 `type: theme_synthesis` 按 `kb_theme_synthesis` 读取；新建使用后者。research 的 `literature_synthesis` 对应主题，`paper_note` 对应外部卡，保留原名。
-- 证据卡 `id` / `citekey` 是同一稳定标识的别名；research 的 `finding_id` 亦是内部卡同一标识。可保留原键；任意两个并存时必须逐字相等，否则报冲突并停止使用该记录做字段过滤或定论，不静默选一个。
-- 主题 `core_papers` 是 research 对 `core_items` 的别名；至少具备一个。两键并存时列表内容及顺序必须一致，否则报冲突。`theme_id` 为主题身份，不能用 `core_items` 代替；`themes` 为路由归属，也不能代替 `theme_id`。
+- 旧 `type: theme_synthesis` 按 `kb_theme_synthesis` 读取；新建使用后者。文献库示例（见「项目扩展与冲突」的表）的 `literature_synthesis` 对应主题，`paper_note` 对应外部卡，保留原名。
+- 证据卡 `id` / `citekey` 是同一稳定标识的别名；文献库示例的 `finding_id` 亦是内部卡同一标识。可保留原键；任意两个并存时必须逐字相等，否则报冲突并停止使用该记录做字段过滤或定论，不静默选一个。
+- 主题 `core_papers` 是文献库示例对 `core_items` 的别名；至少具备一个。两键并存时列表内容及顺序必须一致，否则报冲突。`theme_id` 为主题身份，不能用 `core_items` 代替；`themes` 为路由归属，也不能代替 `theme_id`。
 - 旧工具入口仅有 `type: tool_card`、`tool_id`、`themes`、`platforms`、`triggers`、`updated` 六字段时，保留为 legacy 格式可读，不伪造 `title`、`status` 或核验者。定向升级为新格式时才按新建要求补齐。此例外不适用于新建 `tool_topic`。
 - 新建缺必填、类型不符、枚举非法或别名冲突：明确列出错误，修正前不宣称符合规范。legacy 缺字段：列未记录与适用边界，不自动改值。无法确认是否 legacy 时报告不确定，不靠补默认核验状态消除错误。
 
@@ -68,14 +68,14 @@
 
 | 项目／适用类型 | 已采用字段及映射 | 本规范的边界 |
 |---|---|---|
-| research 主题 | `literature_synthesis`、`theme_id`、`core_papers`（映射 `core_items`） | 保留研究库名称，补通用 `themes` |
-| research 外部卡 | `paper_note`、`citekey`、`year`（整数）、`venue`（非空字符串） | `year` / `venue` 为该项目必填，另有通用 `updated` |
-| research 内部卡／独立故事档 | `internal_finding`、`citekey` 与 `finding_id`（相等）、`project`、`phase`、`year`、`venue`、`updated` | `project` / `phase` / `venue` 为非空字符串，`year` 为整数；正式定论要求 `verified`，未核线索不靠模板升级入库 |
-| skills-hub | 沿用通用类型；选填 `evidence_scope`（非空字符串） | 如 `historical_records_reviewed_not_rerun` 只说明历史记录核对，不表示重跑 |
+| 文献库示例：主题 | `literature_synthesis`、`theme_id`、`core_papers`（映射 `core_items`） | 保留该库原有名称，补通用 `themes` |
+| 文献库示例：外部卡 | `paper_note`、`citekey`、`year`（整数）、`venue`（非空字符串） | `year` / `venue` 为该项目必填，另有通用 `updated` |
+| 文献库示例：内部卡／独立故事档 | `internal_finding`、`citekey` 与 `finding_id`（相等）、`project`、`phase`、`year`、`venue`、`updated` | `project` / `phase` / `venue` 为非空字符串，`year` 为整数；正式定论要求 `verified`，未核线索不靠模板升级入库 |
+| 工具库示例 | 沿用通用类型；选填 `evidence_scope`（非空字符串） | 如 `historical_records_reviewed_not_rerun` 只说明历史记录核对，不表示重跑 |
 | 其他科研／竞赛／教材库的可选候选 | `project`、`phase`、`domain`、`year`、`venue_or_source`、`date`、`workstream`、数据划分／指标／版本字段 | 仅作扩展设计候选，不宣称具体仓库已采用；采用前在其协议声明 |
 
 ## 新建模板入口
 
 - [项目协议](../templates/kb-PROTOCOL.md)：复制后按项目填写协议与规范位置。
 - [主题](../templates/kb-theme.md)：`core_items` 可为空，填真实路由。
-- [外部证据卡](../templates/kb-card-external.md)与[内部证据卡](../templates/kb-card-internal.md)：先以 `skimmed` 记录待核内容，核实后再升状态；research 正式内部卡另遵其强约束。
+- [外部证据卡](../templates/kb-card-external.md)与[内部证据卡](../templates/kb-card-internal.md)：先以 `skimmed` 记录待核内容，核实后再升状态；文献库示例的正式内部卡另遵其强约束。

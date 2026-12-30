@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 384" width="1200" height="384" role="img" aria-labelledby="t d" xml:lang="zh-Hans">
-  <title id="t">人格面具 persona-masks：不写形容词，写数得出的规则</title>
-  <desc id="d">六大主角色面具 p 幕僚长、a 建筑师、s 思索者、d 数据家、e 工程师、c 批判者。动脑想：先读已有选项、不许重复、分阶段发散。独立查：另一个面具审、重跑检查脚本、a 按输出判定。</desc>
+  <title id="t">人格面具 persona-masks：轻度工作流，上下文与记忆隔离。先带 ACE，后放手 PACE</title>
+  <desc id="d">两个主要特点。轻度工作流：小事直接做。上下文与记忆隔离：审查者不看推理，记忆分开存。用法分两步。先带 ACE：出方案、审方案、动手、再审。后放手 PACE：给目标、自动推进、大事停下问你。右上角六个面具依次是 p 幕僚长、a 建筑师、s 思索者、d 数据家、e 工程师、c 批判者。</desc>
 
   <!-- 外层硬阴影与冷钢灰底板（对齐 writing-forge 工坊质感） -->
   <g id="card">
@@ -64,7 +64,16 @@
   <text x="64" y="70" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace" font-size="14" fill="#57068C" font-weight="700" letter-spacing="2.2">AGENT SKILL · MARKDOWN</text>
   <text x="62" y="124" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="52" fill="#1A1423" font-weight="760" letter-spacing="-1.5">人格面具</text>
   <text x="278" y="124" font-family="ui-monospace,'SFMono-Regular',Consolas,monospace" font-size="24" fill="#6E6680">persona-masks</text>
-  <text x="64" y="170" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="25" fill="#1A1423" font-weight="700">不写「请发挥创意」「请仔细检查」，写数得出的规则。</text>
+  <text x="64" y="166.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="29" fill="#1A1423" font-weight="760">轻度工作流</text>
+  <text x="64" y="203.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="29" fill="#1A1423" font-weight="760">上下文与记忆隔离</text>
+  <g id="selling-point-tags">
+    <rect x="329" y="142" width="124" height="28" rx="14" fill="#EFFADC" stroke="#8EDC1E" stroke-width="2"/>
+    <text x="391" y="162.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#1A1423" text-anchor="middle">小事直接做</text>
+    <rect x="328" y="178" width="164" height="30" rx="15" fill="#57068C"/>
+    <text x="410" y="199.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">审查者不看推理</text>
+    <rect x="506" y="178" width="126" height="30" rx="15" fill="#57068C"/>
+    <text x="569" y="199.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">记忆分开存</text>
+  </g>
 
   <!-- 右上 6 具面具队列（全数纯白 #FFFFFF 面盘）：p / a / s / d / e / c -->
   <g id="masks-row">
@@ -148,53 +157,64 @@
     </g>
   </g>
 
-  <!-- 第 1 行：s 动脑想（纯白脸底） -->
-  <g transform="translate(86 226) scale(0.38)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
-    <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
-    <path d="M0 -44 L5 -30 L19 -25 L5 -20 L0 -6 L-5 -20 L-19 -25 L-5 -30Z" fill="#F5A623" stroke-width="2.6"/>
-    <circle cx="-19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
-    <circle cx="19" cy="10" r="10" fill="#4A4AA8" stroke-width="3"/>
+  <!-- 第 1 行：先带 ACE（a 面具，图形与右上队列相同） -->
+  <g id="row-ace">
+    <g transform="translate(86 247) scale(0.38)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
+      <path d="M0 -42 L13 -24 L0 -6 L-13 -24Z M-13 -24 L13 -24 M0 -42 L0 -6" fill="#1CC6E8" stroke-width="2.6"/>
+      <rect x="-30" y="2" width="14" height="28" rx="3" fill="#1CC6E8" stroke-width="2.6"/>
+      <rect x="16" y="2" width="14" height="28" rx="3" fill="#1CC6E8" stroke-width="2.6"/>
+    </g>
+    <text x="122" y="255.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="24" fill="#1A1423" font-weight="760">先带 ACE：</text>
+    <g fill="#F3EEF8" stroke="#57068C" stroke-width="2">
+      <rect x="328" y="225" width="118" height="44" rx="22"/>
+      <rect x="506" y="225" width="118" height="44" rx="22"/>
+      <rect x="684" y="225" width="94" height="44" rx="22"/>
+      <rect x="838" y="225" width="94" height="44" rx="22"/>
+    </g>
+    <path d="M457 247 H495 M486 240 L495 247 L486 254 M635 247 H673 M664 240 L673 247 L664 254 M789 247 H827 M818 240 L827 247 L818 254" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" font-weight="600" fill="#1A1423" text-anchor="middle">
+      <text x="387" y="255">出方案</text>
+      <text x="565" y="255">审方案</text>
+      <text x="731" y="255">动手</text>
+      <text x="885" y="255">再审</text>
+    </g>
   </g>
-  <text x="122" y="235" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="25" fill="#1A1423" font-weight="760">动脑想</text>
-  <text x="212" y="235" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#6E6680">「请发挥创意」</text>
-  <path d="M210 227 L366 227" stroke="#57068C" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round"/>
-  <path d="M378 227 L410 227 M401 220 L410 227 L401 234" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="422" y="207" width="158" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
-  <text x="501" y="234" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">先读已有选项</text>
-  <rect x="590" y="207" width="114" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
-  <text x="647" y="234" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">不许重复</text>
-  <rect x="714" y="207" width="136" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
-  <text x="782" y="234" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">分阶段发散</text>
 
-  <!-- 第 2 行：c 独立查 -->
-  <g transform="translate(86 290) scale(0.38)" stroke="#1A1423" stroke-linejoin="round" stroke-linecap="round">
-    <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
-    <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke-width="4.5"/>
-    <path d="M-36 -24 L-8 -19 L-8 -11 Z" fill="#8B2BE2" stroke-width="2.6"/>
-    <path d="M4 -17 L30 -34 L36 -27 L9 -10Z" fill="#8B2BE2" stroke-width="2.6"/>
-    <path d="M-32 0 L-10 0" stroke-width="3"/>
-    <path d="M-27 0 a6 6 0 0 0 12 0Z" fill="#8B2BE2" stroke-width="2"/>
-    <circle cx="18" cy="4" r="14" fill="#B98AF0" stroke-width="3.5"/>
-    <path d="M11 -2 L20 -9 M10 6 L24 -6" stroke="#FFFFFF" stroke-width="2.2"/>
-  </g>
-  <text x="122" y="299" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="25" fill="#1A1423" font-weight="760">独立查</text>
-  <text x="212" y="299" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="22" fill="#6E6680">「请仔细检查」</text>
-  <path d="M210 291 L366 291" stroke="#57068C" stroke-width="2.2" stroke-opacity="0.85" stroke-linecap="round"/>
-  <path d="M378 291 L410 291 M401 284 L410 291 L401 298" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="422" y="271" width="150" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
-  <text x="497" y="298" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">另一个面具审</text>
-  <rect x="582" y="271" width="150" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
-  <text x="657" y="298" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="20" font-weight="600" fill="#1A1423" text-anchor="middle">重跑检查脚本</text>
-  <rect x="742" y="271" width="166" height="40" rx="20" fill="#F3EEF8" stroke="#57068C" stroke-width="2"/>
-  <text x="825" y="298" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="19" font-weight="600" fill="#1A1423" text-anchor="middle">依实测结果拍板</text>
-
-  <!-- 右下角元数据徽章（统一 Violet 品牌高对比配色） -->
-  <g id="hero-badges">
-    <rect x="918" y="207" width="220" height="40" rx="12" fill="#57068C" stroke="#3D0466" stroke-width="1.5"/>
-    <text x="1028" y="233" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">表列单角色减负 &gt;91%</text>
-
-    <rect x="918" y="271" width="220" height="40" rx="12" fill="#F3EEF8" stroke="#57068C" stroke-width="1.8"/>
-    <text x="1028" y="297" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="15" font-weight="700" fill="#3D0466" text-anchor="middle">六大角色 · 按复杂度选流程</text>
+  <!-- 第 2 行：后放手 PACE（p 面具，图形与右上队列相同） -->
+  <g id="row-pace">
+    <g transform="translate(86 302) scale(0.38)" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-44 8a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#1A1423" stroke="none" opacity="0.16"/>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="#FFFFFF" stroke="none"/>
+      <g clip-path="url(#clip-p-hero)" stroke="#3D0466">
+        <rect x="-50" y="31.0" width="100" height="3.8" fill="#1CC6E8" stroke-width="1.2"/>
+        <path d="M-50 37.5 H50" fill="none" stroke-width="1.4" stroke-dasharray="5 3"/>
+        <rect x="-50" y="40.0" width="100" height="3.8" fill="#9A60E8" stroke-width="1.2"/>
+        <g fill="none" stroke="#F5A623" stroke-width="2.1" stroke-linecap="round">
+          <line x1="-10" y1="-22" x2="-16" y2="-26"/><line x1="-1" y1="-29" x2="-3" y2="-36"/>
+          <line x1="9" y1="-29" x2="10" y2="-36"/><line x1="19" y1="-25" x2="25" y2="-30"/>
+          <line x1="25" y1="-15" x2="33" y2="-16"/><line x1="25" y1="-5" x2="32" y2="-3"/>
+          <line x1="19" y1="4" x2="24" y2="9"/><line x1="9" y1="7" x2="9" y2="15"/>
+        </g>
+        <circle cx="8" cy="-11" r="9.6" fill="#8B46D9" stroke-width="1.5"/>
+        <circle cx="8" cy="-11" r="5.2" fill="#FFFFFF" stroke-width="1.5"/>
+        <path d="M 8 -25 A 14 14 0 1 1 0.0 0.5 L 2.5 -3.2 A 9.6 9.6 0 1 0 8 -20.6 Z" fill="#F5A623" stroke-width="1.5"/>
+        <path d="M 8 -25 A 14 14 0 0 0 -5.6 -14.6 Q -10.5 0.5 -19.2 21.8 Q -15.6 18.8 -9.5 6.8 Q -4.0 -3.2 -1.2 -9.0 A 9.6 9.6 0 0 1 8 -20.6 Z" fill="#1CC6E8" stroke-width="1.5"/>
+      </g>
+      <path d="M-50 0a50 58 0 1 0 100 0a50 58 0 1 0 -100 0z" fill="none" stroke="#1A1423" stroke-width="4.5"/>
+    </g>
+    <text x="122" y="310.5" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="24" fill="#1A1423" font-weight="760">后放手 PACE：</text>
+    <g fill="#F3EEF8" stroke="#57068C" stroke-width="2">
+      <rect x="328" y="280" width="118" height="44" rx="22"/>
+      <rect x="506" y="280" width="140" height="44" rx="22" fill="#EFFADC" stroke="#8EDC1E"/>
+      <rect x="706" y="280" width="186" height="44" rx="22" fill="#FEEFDC" stroke="#F7931E"/>
+    </g>
+    <path d="M457 302 H495 M486 295 L495 302 L486 309 M657 302 H695 M686 295 L695 302 L686 309" fill="none" stroke="#57068C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Segoe UI',sans-serif" font-size="23" font-weight="600" fill="#1A1423" text-anchor="middle">
+      <text x="387" y="310">给目标</text>
+      <text x="576" y="310">自动推进</text>
+      <text x="799" y="310">大事停下问你</text>
+    </g>
   </g>
 </svg>

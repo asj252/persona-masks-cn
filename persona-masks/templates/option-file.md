@@ -16,7 +16,7 @@ updated: "YYYY-MM-DD"
 
 # Q{编号} {问题}
 
-<!-- 模板：复制为 `personas/spark/options/{YYYY-MM-DD}-{短名}.md`，并在 `personas/spark/options.md` 目录里登记一行（s 与 a 都可写）。删除本注释。 -->
+<!-- 模板：复制为 `persona_masks/spark/options/{YYYY-MM-DD}-{短名}.md`，并在 `persona_masks/spark/options.md` 目录里登记一行（s 与 a 都可写）。删除本注释。 -->
 
 - 目标与判据：{一两句；判据含可检查的量加阈值，或附通过条件的是／否问句}
 - 框定：{指向 `implementation_plan.md` §1 框定，见 references/architect-workflows.md 的 plan 段「框定」；简单场景免打扰填「—（免框定）」}

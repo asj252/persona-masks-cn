@@ -7,7 +7,7 @@ updated: "YYYY-MM-DD"
 
 # 实例与单元登记
 
-<!-- 模板：复制为 `personas/INSTANCES.md`；删除本注释。 -->
+<!-- 模板：复制为 `persona_masks/INSTANCES.md`；删除本注释。 -->
 
 命名只用英文字母与数字，中间可用连字号（`[A-Za-z0-9]+(-[A-Za-z0-9]+)*`，如 `#paper-ideas`），不靠大小写区分两个名称。未登记的标签第一次出现时登记；指什么看不出来时先问用户。
 

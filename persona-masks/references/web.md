@@ -3,11 +3,11 @@
 适用：在网页端（如 claude.ai 的对话或项目）使用本包。前提是那里没有本机文件系统，项目文件对助手（如 Claude）只读，skill 自己的文件也写不回去；实际行为与此不符时，按宿主当时能做到的说明，不假装。
 
 ## 保留与取消
-- **保留**：s、a、e、c、d 的角色规则；kis 的讲解规则；循环 asd（含查重子模式）。这些规则在 `roles.md`、`loops.md`、`kis.md` 里，没有被带进网页端的，对应规则不可用，要说明。
-- **取消**：资料目录（PROFILE、LOG）；项目层的 kis 元素表、`kb/`（或 `lit_kb/`）与 `personas/` 的其余文件；`kb`（含别名 `wid` 与 `wid:` 快照）；按需装配脚本；习惯包；派发到外部 cli。取消后 kis 不查表（凭当前对话选元素，仍先写公式）。
+- **保留**：s、a、e、c、d 的角色规则；kis 的讲解规则；循环 asd（含查重子模式）。要带进网页端的文件：`SKILL.md`；`references/` 下的 `web.md`（本页）、`skill-governance.md`、`roles.md`、`role-s.md`、`role-a.md`、`role-e.md`、`role-c.md`、`role-d.md`、`architect-workflows.md`、`common-workflows.md`、`loops.md`、`kis.md`、`evaluation.md` 与各 `evaluation-*.md`、`visual-review.md`、`hermes/kanban-dispatch.md`（只在要求冷审时用，看板派工不适用）；本页格式引用的 `templates/outline.md` 与 `templates/option-file.md`。不用带的文件：`role-p.md`、`project-memory.md`、`state-and-log.md`、`kb.md`、`kb-maintenance.md`、`INSTALL.md` 与 `habits/`，它们属于网页端不用的部分（全局 p、项目层、资料目录、kb、安装与习惯包），读到指向它们的链接就跳过。角色正文在各 `role-*.md`，`roles.md` 只有共同规则与链接。该带而没带进去的，对应规则不可用，要说明。
+- **取消**：资料目录（PROFILE、LOG）；项目层的 kis 元素表、`kb/`（或 `lit_kb/`）与 `persona_masks/` 的其余文件；`kb`（含别名 `wid` 与 `wid:` 快照）；按需装配脚本；习惯包；派发到外部 cli。取消后 kis 不查表（凭当前对话选元素，仍先写公式）。
 - **只手动维护一份文件** `persona_brain.md`：在网页端把项目层的章程（`outline.md` 去进度化部分）、任务与待办（`implementation_plan.md`＋`task.md` 的步骤树与 `Backlog`，兼容 `0.8.x` 旧节结构）、`plan_history.md`、`options.md`、`data_collected.md` 合成同一份（不建全局 `principal/` 目录与 `e#ops` 脚本），格式与项目层模板保持对齐，不简化。
 - **a 与 s**：同一对话里「不告诉 s 倾向」和 a 读 `options.md` 的范围做不到，首次发生时说明一次，不伪装。
-- **c**：在同一对话里不是独立审查，不冒称；需要时请用户另开一个新对话，只贴产物与依据，让那个对话戴 c。
+- **c**：在同一对话里不是独立审查，不冒称；需要时请用户另开一个新对话，只贴产物、基准与客观依据（含直接关联入口、共用模块与配置），并照 `role-c.md` 的送审要求带上扩大范围那一行、不附自评结论；涉及画面、动画，或用户点名画面异常时，把 `visual-review.md` 一并贴上，并按它附齐材料、写提示词，让那个对话戴 c。
 - **d**：用网页端可用的搜索；规则不变（有链接，无来源的标「无来源」）；没有联网时说明，不凭记忆补链接。
 
 ## 这一份文件怎么维护

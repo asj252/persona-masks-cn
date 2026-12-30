@@ -1,6 +1,6 @@
 # 项目层动作细则
 
-来自 T031（issue #77、作者“执行3 + 4”）：由 [项目层入口](project-memory.md) 按动作读取；项目适用条件与权限下限仍以入口为准。
+由 [项目层入口](project-memory.md) 按动作读取；项目适用条件与权限下限仍以入口为准。
 
 ## setup：建档与结构
 
@@ -8,10 +8,10 @@
 
 ### 何时建立
 不自动建立。由用户要求，或 a 提出、用户同意后，把本包 `templates/` 中需要的模板复制进项目，只建用得上的面具资料夹。
-模板对应（全部 Markdown 模板均含 `snake_case` YAML frontmatter）：`personas-README.md` → `personas/README.md`；`INSTANCES.md`；`kis.md` → `personas/kis.md`（启用 kis 时用的项目共用元素表）；`outline.md` → `personas/architect/outline.md`（静态总目标、代号表、决定与阈值）；`implementation_plan.md` → 子项目的 `<子目录>/implementation_plan.md`（或 `personas/architect/implementation_plan.md`，对齐 Antigravity `/plan` 设计契约与 `budget_envelope`）；`task.md` → 子项目的 `<子目录>/task.md`（或 `personas/architect/task.md`，法定进度源：合并步骤树与 `## Backlog`，YAML 头含硬 DDL、状态与认知闭环字段，跨专案四象限归全局 `principal/quadrants.md`）；兼容旧模板 `plan.md`（`<子目录>/PLAN.md` 或 `plan.md`）与 `backlogs.md`（`personas/architect/backlogs.md`，供 `0.8.x` 旧项目沿用，不强制改名）；`plan-history.md` → `personas/architect/plan_history.md`；`options.md` → `personas/spark/options.md`；`option-file.md` → `personas/spark/options/<YYYY-MM-DD>-<短名>.md`（一个问题一份）；`handoff.md` → 项目的交接文件（位置由项目定，如根目录的 `HANDOFF.md`）；`data-collected.md` → `personas/collector/data_collected.md`；`kb-README.md` → `kb/README.md`（或 `lit_kb/README.md`，问题／工作线到主题的索引）；`kb-PROTOCOL.md` → `kb/PROTOCOL.md`（或 `lit_kb/PROTOCOL.md`）；`kb-theme.md` → `kb/themes/<主题>.md`（Tier 2 路由表）；`kb-card-external.md` → `kb/cards/<id>.md`（或 `lit_kb/papers/<citekey>.md`，Tier 3 外部基准卡）；`kb-card-internal.md` → `kb/cards/internal_<slug>.md`（或 `lit_kb/papers/internal_<slug>.md`，Tier 3 内部知识点卡）；`MEMORY.md` → `personas/<面具>/MEMORY.md`；`critic.md`；`critic-shapes.md` → `personas/critic/shapes.md`；`critic-log.md` → `personas/critic/log.md`；`critic-review.md` → `tasks/<任务>/c_runs/<轮>/c_review.md`（含 YAML 头审查结论）；`engineer-preflight.md` → `personas/engineer/preflight.md`。全局 `p` 端另备 4 份可选模板：`principal-quadrants.md`、`principal-dispatches.md`、`principal-resources.yaml`、`principal-telemetry.jsonl` → 复制至全局控制中心或资料目录 `principal/` 下对应文件名（去掉 `principal-` 前缀）。后几类属「项目或全局可采用的做法」，不采用就不建。
+模板对应（全部 Markdown 模板均含 `snake_case` YAML frontmatter）：`personas-README.md` → `persona_masks/README.md`；`INSTANCES.md`；`kis.md` → `persona_masks/kis.md`（启用 kis 时用的项目共用元素表）；`outline.md` → `persona_masks/architect/outline.md`（静态总目标、代号表、决定与阈值）；`implementation_plan.md` → 子项目的 `<子目录>/implementation_plan.md`（或 `persona_masks/architect/implementation_plan.md`，对齐 Antigravity `/plan` 设计契约与 `budget_envelope`）；`task.md` → 子项目的 `<子目录>/task.md`（或 `persona_masks/architect/task.md`，法定进度源：合并步骤树与 `## Backlog`，YAML 头含硬 DDL、状态与认知闭环字段，跨专案四象限归全局 `principal/quadrants.md`）；兼容旧模板 `plan.md`（`<子目录>/PLAN.md` 或 `plan.md`）与 `backlogs.md`（`persona_masks/architect/backlogs.md`，供 `0.8.x` 旧项目沿用，不强制改名）；`plan-history.md` → `persona_masks/architect/plan_history.md`；`options.md` → `persona_masks/spark/options.md`；`option-file.md` → `persona_masks/spark/options/<YYYY-MM-DD>-<短名>.md`（一个问题一份）；`handoff.md` → 项目的交接文件（位置由项目定，如根目录的 `HANDOFF.md`）；`data-collected.md` → `persona_masks/collector/data_collected.md`；`kb-README.md` → `kb/README.md`（或 `lit_kb/README.md`，问题／工作线到主题的索引）；`kb-PROTOCOL.md` → `kb/PROTOCOL.md`（或 `lit_kb/PROTOCOL.md`）；`references/kb-yaml.md` → `kb/YAML_SPEC.md`（或 `lit_kb/YAML_SPEC.md`，上述协议链接的字段规范，建库时一起复制）；`kb-theme.md` → `kb/themes/<主题>.md`（Tier 2 路由表）；`kb-card-external.md` → `kb/cards/<id>.md`（或 `lit_kb/papers/<citekey>.md`，Tier 3 外部基准卡）；`kb-card-internal.md` → `kb/cards/internal_<slug>.md`（或 `lit_kb/papers/internal_<slug>.md`，Tier 3 内部知识点卡）；`MEMORY.md` → `persona_masks/<面具>/MEMORY.md`；`critic.md`；`critic-shapes.md` → `persona_masks/critic/shapes.md`；`critic-log.md` → `persona_masks/critic/log.md`；`critic-review.md` → `tasks/<任务>/c_runs/<轮>/c_review.md`（含 YAML 头审查结论）；`engineer-preflight.md` → `persona_masks/engineer/preflight.md`。全局 `p` 端另备 4 份可选模板：`principal-quadrants.md`、`principal-dispatches.md`、`principal-resources.yaml`、`principal-telemetry.jsonl` → 复制至全局控制中心或资料目录 `principal/` 下对应文件名（去掉 `principal-` 前缀）。后几类属「项目或全局可采用的做法」，不采用就不建。
 
 ### 结构
-- `personas/`
+- `persona_masks/`
   - `README.md`：本项目的面具分工、预设读与不能写、教训放哪。
   - `INSTANCES.md`：实例（#标签）与单元登记。
   - `critic.md`：本项目 c 的范围、权限与触发点（可选）。
@@ -32,7 +32,7 @@
 
 ## manage：管理与记忆
 
-`personas/` 核心管理文件、工作线双档（`implementation_plan.md` ＋ `task.md`）与可选的 `kb/`（或 `lit_kb/`）用到时才从模板建立；项目已有等价文档时，在 `personas/README.md` 指向它，不重复建；没有 `personas/` 的项目，`options.md`、`task.md`（或旧制 `plan.md`）与 `data_collected.md` 一样先问用户记在哪里，或只写在回复里。分工：`outline.md` 去进度化后只当本项目静态章程（总目标、内部代号对照表、跨实例决定、判据与代理指标阈值），**不再维护**「工作线与战役指针表」或甘特排程（跨项目四象限总览上移至 `p` 的 `principal/quadrants.md`，单专案步骤进度留在各子项目局部 `task.md`）；项目选择双档时，在子项目或 `architect/` 建立 `implementation_plan.md`（设计规范＋`budget_envelope`）与作为**法定进度源**的 `task.md`（复选框步骤树＋底部 `## Backlog` 节＋内生状态与可选科研闭环 YAML 块；单实例决定记在 `implementation_plan.md` 或 `HANDOFF.md`）；`0.8.x` 旧项目已有 `<子目录>/PLAN.md`／`architect/plan.md` ＋ `architect/backlogs.md` 的保持原样兼容，不强制自动改名；`plan_history.md` 收已完结（成功、失败或被取代）及久未更新（如两个月）经用户同意移入并标为「搁置」的计划树；`options.md` 的通过方向要做时，转成 `task.md` 的步骤／Backlog 行，或直接写任务书。多实例项目的计划树编号按实例隔离（`P-<实例>-<序号>`），各实例跨同实例全部子项目与 `plan_history.md` 独立递增；单实例可用 `P1、P2`，已冻结旧树不回溯改号。日常执行只更新局部法定进度源（`task.md` 或兼容旧 `PLAN.md`），仅在结案或经用户确认归档搁置时迁入 `plan_history.md`。
+`persona_masks/` 核心管理文件、工作线双档（`implementation_plan.md` ＋ `task.md`）与可选的 `kb/`（或 `lit_kb/`）用到时才从模板建立；项目已有等价文档时，在 `persona_masks/README.md` 指向它，不重复建；没有 `persona_masks/` 的项目，`options.md`、`task.md`（或旧制 `plan.md`）与 `data_collected.md` 一样先问用户记在哪里，或只写在回复里。分工：`outline.md` 去进度化后只当本项目静态章程（总目标、内部代号对照表、跨实例决定、判据与代理指标阈值），**不再维护**「工作线与战役指针表」或甘特排程（跨项目四象限总览上移至 `p` 的 `principal/quadrants.md`，单专案步骤进度留在各子项目局部 `task.md`）；项目选择双档时，在子项目或 `architect/` 建立 `implementation_plan.md`（设计规范＋`budget_envelope`）与作为**法定进度源**的 `task.md`（复选框步骤树＋底部 `## Backlog` 节＋内生状态与可选科研闭环 YAML 块；单实例决定记在 `implementation_plan.md` 或 `HANDOFF.md`）；`0.8.x` 旧项目已有 `<子目录>/PLAN.md`／`architect/plan.md` ＋ `architect/backlogs.md` 的保持原样兼容，不强制自动改名；`plan_history.md` 收已完结（成功、失败或被取代）及久未更新（如两个月）经用户同意移入并标为「搁置」的计划树；`options.md` 的通过方向要做时，转成 `task.md` 的步骤／Backlog 行，或直接写任务书。多实例项目的计划树编号按实例隔离（`P-<实例>-<序号>`），各实例跨同实例全部子项目与 `plan_history.md` 独立递增；单实例可用 `P1、P2`，已冻结旧树不回溯改号。日常执行只更新局部法定进度源（`task.md` 或兼容旧 `PLAN.md`），仅在结案或经用户确认归档搁置时迁入 `plan_history.md`。
 
 - **不重复项目已有文档**：现况、待办、决定、任务与验收、写作规范各有其档；面具资料夹只放那些文档放不下的东西（取舍理由、错误形状、按情境的检查表）。
 - **状态只写一处，日常只改局部**：任务与计划节点的当前状态只写在法定进度源（新项目为各工作线／子项目的 `task.md`，兼容旧项目为 `<子目录>/PLAN.md`、单目录 `architect/plan.md` 或 `INSTANCES.md`；项目另指定了进度源的写在那里）。法定进度源的步骤树与顶层内生状态／闭环 YAML 头统一由专案 a 单点维护（跨专案四象限、`quota_boost` 与 `p_push_round` 统一在全局 `principal/` 记录，p 与 `e#ops` 对专案文件仅只读扫描、绝不直接改写），e 只可追加或勾选 `task.md` 底部的 `## Backlog` 条目（或兼容旧 `architect/backlogs.md`），不擅改主步骤树与优先级。任务书的状态栏与 e 的回报是该任务自己的记录，照写。`outline.md`、交接与汇总不另写子节点状态句，只引用法定进度源（`e#ops` 通过读取各仓 `task.md` 头部 YAML 向全局 `principal/quadrants.md` 与个人科研助理 WebApp 汇总看板状态）。项目可以加一个检查脚本，找出别处与进度源不一致的状态句。
@@ -55,7 +55,7 @@
 
 ## review：项目可采用的做法
 
-下列做法**不是默认**，也不写成默认循环的一步；项目在 `personas/README.md` 或 `personas/critic.md` 写明采用哪几项才生效：
+下列做法**不是默认**，也不写成默认循环的一步；项目在 `persona_masks/README.md` 或 `persona_masks/critic.md` 写明采用哪几项才生效：
 - **一个单元一个持续的 c**：单元（如 `#Demo/U{编号}`）内的任务书与交付都送同一个 c；单元结束就关，下一单元另开，跨单元经验只经错误形状传递。载体无法续用时，「持续」指同一份记忆与错误形状，不指同一个会话（见 [角色](roles.md) 的 c 段）。
 - **c 写审计产出**：c 可以写项目的审计目录（诊断结果、报告），由 a 提交；c 仍不改待审物。（装了 `brief-workflow` 的，由该包规定。）
 - **终审另开干净上下文的 c**：单元终审由新开的 c 执行，先只拿产物做冷读并写下记录，之后才读基线诊断；终审完成前不读本单元的任务书与 c 的记录。（装了 `brief-workflow` 的，由该包规定。）
@@ -66,5 +66,5 @@
 
 ## kis：项目表与迁移
 
-- `personas/kis.md` 是项目共用元素表，启用 kis 的角色或单用 kis 的执行者可读，由 a、启用 kis 且有写权限的 s／e／d，或单用 kis 且有写权限的执行者维护；这一共用表不受「谁的资料夹谁写」限制，但仍受宿主、任务书与项目权限约束（只读派发的 c 或受写权限限制的执行者只读查表，新条目写在回复中，有 a 时交 a 记入、单用时供用户保存，且 c 不改待审物）。只在用户同意后从模板建立；项目已有等价表时在 `personas/README.md` 指向它，不重复建。
+- `persona_masks/kis.md` 是项目共用元素表，启用 kis 的角色或单用 kis 的执行者可读，由 a、启用 kis 且有写权限的 s／e／d，或单用 kis 且有写权限的执行者维护；这一共用表不受「谁的资料夹谁写」限制，但仍受宿主、任务书与项目权限约束（只读派发的 c 或受写权限限制的执行者只读查表，新条目写在回复中，有 a 时交 a 记入、单用时供用户保存，且 c 不改待审物）。只在用户同意后从模板建立；项目已有等价表时在 `persona_masks/README.md` 指向它，不重复建。
 - 旧个人 `kis.md` 不自动迁移。用户同意并选定条目后，保留来源地迁入；已有相同拆法时补来源，不同视角并列，目标内容有冲突时请用户取舍，不覆盖；个人旧表保留。没有项目或用户不建表时只在回复里给出条目。

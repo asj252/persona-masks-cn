@@ -16,7 +16,7 @@ updated: "YYYY-MM-DD"
 
 # 任务与进度（#Demo）
 
-<!-- 模板：复制为工作线目录 `<子目录>/task.md` 或单目录项目 `personas/architect/task.md`（法定进度源：a 单点维护主步骤树与顶层内生状态/闭环 YAML；跨专案四象限、配额加权 quota_boost 与督促轮次 p_push_round 均由全局 p 在 principal/ 统一记录，p 与 e#ops 仅只读提取本文件、不直接改写；e 可追加底部 Backlog 并更新完成状态，不改优先级与主步骤树。兼容旧制项目延续 `PLAN.md` + `backlogs.md`）。复选框约定：[ ] 待办 | [/] 进行中 | [x] 成功完结 | [-] 失败或被取代（保留原行写明原因，根完结后整棵树迁入 plan_history.md）。删除本注释。 -->
+<!-- 模板：复制为工作线目录 `<子目录>/task.md` 或单目录项目 `persona_masks/architect/task.md`（法定进度源：a 单点维护主步骤树与顶层内生状态/闭环 YAML；跨专案四象限、配额加权 quota_boost 与督促轮次 p_push_round 均由全局 p 在 principal/ 统一记录，p 与 e#ops 仅只读提取本文件、不直接改写；e 可追加底部 Backlog 并更新完成状态，不改优先级与主步骤树。兼容旧制项目延续 `PLAN.md` + `backlogs.md`）。复选框约定：[ ] 待办 | [/] 进行中 | [x] 成功完结 | [-] 失败或被取代（保留原行写明原因，根完结后整棵树迁入 plan_history.md）。删除本注释。 -->
 
 ## Active Plan: P-Demo-1 {计划标题}
 - **设计规范**：[implementation_plan.md](./implementation_plan.md)

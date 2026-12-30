@@ -16,10 +16,17 @@ updated: "{YYYY-MM-DD}"
 
 - **所属主题路由（Theme Backlink）**：[{theme_slug}](../themes/{theme_slug}.md)（若本卡标 `status: deprecated` 并移入 `_archive/`，此相对链接改为 `../../themes/{theme_slug}.md`）
 
+## Current picture
+
+- 现行定论：{先写已核对的来源结论、关键量化结果、适用条件与对本项目的意义。}
+- 适用之未决冲突／近期废止：{保留会影响该定论使用的未决冲突和近期废止提示。逐项标明适用范围，没有则填写「无」。}
+- 其余章节：`## 1. 💡 可复用设计 / 借镜点（Stealable Ideas）`、`## 2. 🔪 致命缺陷与本项目切入点（Critique & Boundary）`、`## 3. ⚙️ 关键实作参数、精确数值与魔鬼细节（Setup & Exact Metrics）`、`## 4. 🔗 原始出处与可直接引用的原文金句（Source & Direct Quotes）`
+
+## 1. 💡 可复用设计 / 借镜点（Stealable Ideas）
+
 > **核心结论与对本项目的切入点（Core Takeaway & Gap）**：
 > {一句话总结该来源的核心做法与量化结果，并明确指出它没有解决本项目的什么问题、留给我们什么切入点。}
 
-## 1. 💡 可复用设计 / 借镜点（Stealable Ideas）
 - **实验 / 架构 / 对照设计**：{哪些基线设定、消融设计、协议或模块接口可以直接沿用}
 - **评估指标 / 检验 / 可视化**：{哪个公式、统计检验或图表做法值得本项目采用}
 

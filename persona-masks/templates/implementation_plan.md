@@ -3,7 +3,7 @@ type: implementation_plan
 project: "{项目名}"
 instance: "#Demo"
 plan_id: "P-Demo-1"
-charter_ref: "../../personas/architect/outline.md"
+charter_ref: "../../persona_masks/architect/outline.md"  # 相对本文件；放在一级子目录时写 ../persona_masks/architect/outline.md
 options_ref: null                     # 源自 s 的通过方向如 Q1/O1；无则填 null
 review_tier: "confirm"                # explore | collect | confirm
 c_verdict: "pending"                  # pending | blocking | approved | skipped_by_user
@@ -18,7 +18,7 @@ updated: "YYYY-MM-DD"
 
 # Implementation Plan: P-Demo-1 {计划标题}
 
-<!-- 模板：复制为工作线目录 `<子目录>/implementation_plan.md` 或单目录项目 `personas/architect/implementation_plan.md`（由 a 维护）。可选采用 Antigravity `/plan` 工件结构；按实际问题填写，不要求每个栏目都有内容。删除本注释。 -->
+<!-- 模板：复制为工作线目录 `<子目录>/implementation_plan.md` 或单目录项目 `persona_masks/architect/implementation_plan.md`（由 a 维护）。可选采用 Antigravity `/plan` 工件结构；按实际问题填写，不要求每个栏目都有内容。删除本注释。 -->
 
 ## 1. Goal & Framing（目标与主要条件）
 - **宏观问题与交付对象**：{项目要交出什么、谁来评判、在全局中的位置。}
@@ -26,7 +26,7 @@ updated: "YYYY-MM-DD"
 - **叫停或转向读数**：{看到什么具体定量或门禁失败就停下或转向。}
 - **方法层目标**：{写成可验证方法问题，不写成某实例好不好。}
 - **当前授权状态**：{例如获批额度上限 `15 USD`；禁止修改已冻结 `exp1/PLAN-E1.frozen.md`。}
-- **既有研究入口**：{`kb/themes/{主题}.md`、`personas/spark/options/` 等内部文献或前作路径。}
+- **既有研究入口**：{`kb/themes/{主题}.md`、`persona_masks/spark/options/` 等内部文献或前作路径。}
 
 ## 2. User Review Required（需人工拍板的红线）
 > [!IMPORTANT]

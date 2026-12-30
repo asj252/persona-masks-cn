@@ -8,7 +8,7 @@ updated: "YYYY-MM-DD"
 
 # 人格面具（本项目的项目层）
 
-<!-- 模板：复制为 `personas/README.md`，按本项目填写；删除用不上的行与本注释。 -->
+<!-- 模板：复制为 `persona_masks/README.md`，按本项目填写；删除用不上的行与本注释。 -->
 
 全局的角色定义（含跨专案全局幕僚长 `p` 与只读统计实例 `e#ops`）在 persona-masks skill，个人规则在资料目录的 PROFILE（与按需设立的全局 `principal/`）；**本目录是本项目的补充**，随仓库版控。两者冲突时以本目录为准，但不能取消 c 的独立上下文、不能要求 c 接收作者的推理、不能给 c 否决权，也不能扩大宿主或项目既有的权限。
 
@@ -41,7 +41,7 @@ a 与 c 按态度切分：对别人产物的独立检查归 c，决定与判定�
 | | 建筑师 | 批判者 | 工程师 | 思索者 | 数据家 |
 |---|---|---|---|---|---|
 | 预设读 | `architect/MEMORY.md`、{规划文件}、库根 `kb/README.md`（或 `lit_kb/README.md`，接受已有小写入口）→相关主题（若有） | `critic.md`、`critic/MEMORY.md`、待审物与依据 | 任务书、{项目指令档}、`engineer/MEMORY.md` | `spark/MEMORY.md`、`options.md`、库根 `kb/README.md`（或 `lit_kb/README.md`，接受已有小写入口）→相关主题（若有） | `collector/MEMORY.md`、`data_collected.md`、库根 `kb/README.md`（或 `lit_kb/README.md`，接受已有小写入口）→相关主题（若有） |
-| 不能写 | {由 e 实施的内容}、别人的资料夹里记忆以外的文件（`spark/options.md`、`spark/options/` 与项目 `kb/` 或 `lit_kb/` 除外） | 待审物、别人的资料夹、`kis.md`、`kb/`（或 `lit_kb/`） | 别人的资料夹、{规划文件}（`task.md` 底部 `## Backlog` 或兼容旧 `architect/backlogs.md` 的条目与状态除外；`e#ops` 严禁写任何专案文件） | 别人的资料夹、实施 | 别人的资料夹、自己资料夹以外的文件（获授权的资料记录文件、项目 `kb/` 或 `lit_kb/` 与启用 kis 时的 `kis.md` 除外） |
+| 不能写 | {由 e 实施的内容；小改动与用户指定的例外见 persona-masks 的 a 段}、别人的资料夹里记忆以外的文件（`spark/options.md`、`spark/options/` 与项目 `kb/` 或 `lit_kb/` 除外） | 待审物、别人的资料夹、`kis.md`、`kb/`（或 `lit_kb/`） | 别人的资料夹、{规划文件}（`task.md` 底部 `## Backlog` 或兼容旧 `architect/backlogs.md` 的条目与状态除外；`e#ops` 严禁写任何专案文件） | 别人的资料夹、实施 | 别人的资料夹、自己资料夹以外的文件（获授权的资料记录文件、项目 `kb/` 或 `lit_kb/` 与启用 kis 时的 `kis.md` 除外） |
 
 **谁的资料夹谁写**。跨面具传话写在自己的资料夹或任务书里，让对方来读。
 
