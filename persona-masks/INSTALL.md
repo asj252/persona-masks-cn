@@ -1,4 +1,4 @@
-# Persona Masks 0.11.0 · 安装与试用
+# Persona Masks 0.11.1 · 安装与试用
 
 本包为试用中的文件型 skill；只有 Markdown 指令、可选 Codex UI 元数据与一个可选的只读装配脚本（`scripts/load_mask_context.py`，Python 3 标准库），没有服务、数据库或后台监听器。
 包分三部分：**系统核心**（SKILL.md、references/、templates/、scripts/，一定安装）；**习惯包**（habits/，逐包询问是否安装，装了才写进个人 PROFILE）；项目内容不在包内。
@@ -45,7 +45,7 @@ PROFILE.md、LOG.md 是个人运行数据，不随包分发；首次使用按需
    | `issue-requests` | 发现 skill 该改的地方时开在固定仓库的 issue；默认先问用户，开不了时有后备，合并后留言再关 | 宿主能执行 `gh` 或同等的 issue 接口并已登录；联网 |
 
 2. 问用户是否安装、装哪几个；不装的照包默认。
-3. 对选中的包，按 [习惯包](habits/README.md) 把规则写进资料目录的 PROFILE（来源栏标 `habits/<名称>@0.11.0`＋本次安装的 LOG 事件键），并记 LOG。包内另有前提的（如 `brief-workflow` 的资料目录须为 git 仓库），按该包说明处理。
+3. 对选中的包，按 [习惯包](habits/README.md) 把规则写进资料目录的 PROFILE（来源栏标 `habits/<名称>@0.11.1`＋本次安装的 LOG 事件键），并记 LOG。包内另有前提的（如 `brief-workflow` 的资料目录须为 git 仓库），按该包说明处理。
 4. **双字母分层选项编号与 `0–13` 偏好度配置询问**：首次安装或升级时，先读[公共细则](references/common-workflows.md)「ask：提问偏好与盲评豁免」，再询问用户如何登记偏好度设定（三选一）。双字母分层选项编号默认适用，可用 `question.two_letter_option_code` 登记。
    - **修改全局设定**：将 `question.preference_0_13` 登记在个人资料目录的 `PROFILE.md`（状态为「已采用」，来源栏标本次安装或升级的 LOG 事件键），兼容旧键 `question.preference_0_15`。经用户确认后，可同步到宿主全局指令文件。
    - **仅修改当前项目设定**：经用户确认后，将 `question.preference_0_13` 登记在项目所有面具共读的 `persona_masks/README.md`、`AGENTS.md` 或 `CLAUDE.md`。
@@ -53,6 +53,10 @@ PROFILE.md、LOG.md 是个人运行数据，不随包分发；首次使用按需
    - **规则细则**：按[公共细则](references/common-workflows.md)「ask：提问偏好与盲评豁免」执行，优先级、格式与盲评豁免都以该节为准。
 
 升级说明按版本从新到旧排列，每一节只写该版本相对前一版本的变化；从更早的版本升级时，从对应的一节读起，向上依次读完每一节，各节里的迁移都要做。
+
+## 从 0.11.0 升级
+1. 更换 skill 文件（两处安装位置保持逐字相同），资料目录原样保留。变化：任务做完汇报时，`a` 要单列未验证项，`p` 转达时照样带到，见 `references/role-a.md`「汇报要单列未验证项」。
+2. 习惯包本版没有变化，PROFILE 不需要改；来源栏示例改标 `@0.11.1`。
 
 ## 从 0.10.0 升级
 1. 更换 skill 文件（两处安装位置保持逐字相同），资料目录原样保留。新增 `references/visual-review.md`。
